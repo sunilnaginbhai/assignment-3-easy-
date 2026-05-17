@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    width: 100%;
+    height: 100%;
+    background-color: #280535;
+}
+nav{
+    width: 100%;
+    height: 40px;
+    display:flex;
+    align-items: center;
+    justify-content:space-around;
+     gap: 1040px;
+}
+nav h5,h1{ 
+    color: white;
+   
+}
+
+
+
+section{
+    width: 100%;
+    height: calc(100% - 40px);
+    padding: 25px;
+    display: flex;
+    gap:3%;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.card{
+    width: 22%;
+    height: 305px;
+    background-color: #85738149;
+    border-radius: 30px;
+    object-fit:cover;
+}
+
+ .card .box1{
+    width: 100%;
+    height: 70%;
+    border-radius:30px;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+
+}
+.imgbox1{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://i.pinimg.com/1200x/bd/0a/92/bd0a922b14b9cce1da868e29a45f8e62.jpg");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;
+
+}
+.content{
+    width: 100%;
+    height:40px;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.imgbox2{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSexG86OxfTB7c_DwJdQYF9Q0QXn2bm-vIYsZBcFdW3A4nrAkys");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+
+
+.imgbox3{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRITej_bPlpHNbNzEOi-53-KYFbpfatWmMlLC64EGouMDM79WBh");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+
+.imgbox4{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_igKW0hdEKremC6n1jLe0TXfUowe-Kqxz2XfUL4LW2ddRSsRX");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+
+
+.imgbox5{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXcuV2VsxnNQlFlK1c-MaMHtG-ZrQvOwFJL1WGbXwH9l_80q4p");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+
+
+.imgbox6{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWfodV2ZQaHaRVwj0wE-eyAQ90Z9mJzRtuTEVn9tx8KEatBM8_");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+
+
+.imgbox7{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWuraGR89l5zjztQ3V1y_W8N1Vg6MEU9sialAhFyLenZ2pOT_");
+    background-size: cover;
+    object-fit:cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+
+
+.imgbox8{
+    width: 70%;
+    height: 100%;
+    background-color: chartreuse;
+    background-image: url("https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-bHKnEnbnu_y9FWmIHV15XwbePU9soOhzGITcoBi6-33fQjgi");
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 30px;
+    border:4px solid white;   
+}
+.btn{
+    width: 100%;
+    height: calc(100% - 253.5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+
+.btn button{
+    width: 180px;
+    height: 50px;
+    border-radius: 40px;
+     background-color: #85738149;
+    border: 4px solid #8f50ce;
+}
