@@ -7,7 +7,7 @@
 html, body{
     height: 100%;
     width: 100%;
-    color:white;
+    color: white;
 }
 main{
     width: 100%;
@@ -20,11 +20,10 @@ nav{
     display:flex;
     align-items: center;
     justify-content:space-around;
-     gap: 1040px;
+    gap: 1040px;
 }
 nav h5,h1{ 
     color: white;
-   
 }
 
 
@@ -58,14 +57,14 @@ section{
 
 }
 .imgbox1{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+    width: 60%;
+    height: 90%;
     background-image: url("https://i.pinimg.com/1200x/bd/0a/92/bd0a922b14b9cce1da868e29a45f8e62.jpg");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;
+    transition:0.5s;
 
 }
 .content{
@@ -75,88 +74,96 @@ section{
     display: flex;
     align-items: center;
     justify-content: space-around;
+    padding-bottom: 10px;
 }
 
 .imgbox2{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+     width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSexG86OxfTB7c_DwJdQYF9Q0QXn2bm-vIYsZBcFdW3A4nrAkys");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 
 
 .imgbox3{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+     width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRITej_bPlpHNbNzEOi-53-KYFbpfatWmMlLC64EGouMDM79WBh");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 
 .imgbox4{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+     width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_igKW0hdEKremC6n1jLe0TXfUowe-Kqxz2XfUL4LW2ddRSsRX");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 
 
 .imgbox5{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+    width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXcuV2VsxnNQlFlK1c-MaMHtG-ZrQvOwFJL1WGbXwH9l_80q4p");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 
 
 .imgbox6{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+     width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWfodV2ZQaHaRVwj0wE-eyAQ90Z9mJzRtuTEVn9tx8KEatBM8_");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 
 
 .imgbox7{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+    width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWuraGR89l5zjztQ3V1y_W8N1Vg6MEU9sialAhFyLenZ2pOT_");
     background-size: cover;
     object-fit:cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 
 
 .imgbox8{
-    width: 70%;
-    height: 100%;
-    background-color: chartreuse;
+    width: 60%;
+    height: 90%;
     background-image: url("https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-bHKnEnbnu_y9FWmIHV15XwbePU9soOhzGITcoBi6-33fQjgi");
     background-size: cover;
     object-fit: cover;
     border-radius: 30px;
     border:4px solid white;   
+    transition:0.5s;
+
 }
 .btn{
     width: 100%;
@@ -173,4 +180,70 @@ section{
     border-radius: 40px;
      background-color: #85738149;
     border: 4px solid #8f50ce;
+    transition: 0.5s;
+    cursor: pointer;
+}
+svg:hover{
+   cursor: pointer;
+}
+
+button:hover{
+    background-color: #998a95;
+}
+
+.imgbox1:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+}
+
+.imgbox2:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
+}
+
+
+.imgbox3:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
+}
+
+
+.imgbox4:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
+}
+
+
+.imgbox5:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
+}
+
+
+.imgbox6:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
+}
+.imgbox7:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
+}
+.imgbox8:hover{
+    transform: translateY(-12px);
+    cursor: pointer;
+     box-shadow: 0 0 20px 5px rgba(0, 255, 255, 0.7);
+
 }
